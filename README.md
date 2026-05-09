@@ -40,6 +40,8 @@ SQL KPI Queries
       ↓
 Power BI Dashboard
 
+## Dashboard Preview
 
+![Dashboard](dashboards/screenshots/dashboard_overview.png)
 
 
